@@ -9,3 +9,24 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+# Database files
+*.db
+
+# Lock files
+*.lock
+uv.lock
+
+# macOS system files
+.DS_Store
+
+# SSH keys and credentials
+eval*
+*.pub
+
+# FAISS index files
+notebook/faiss_index/
+faiss_index/
+
+# Environment files
+.env.example
